@@ -1,0 +1,1 @@
+![Schema](https://i.postimg.cc/GtMHkyNc/movietrackerdb.png)
