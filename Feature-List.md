@@ -19,7 +19,8 @@
 ## 5.Favorites 
 * Users can favorite a Movie
 
-
+##Bouns 
+* Track Movies that has been watched and submit as watch again movies
 
      
    
