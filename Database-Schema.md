@@ -1,1 +1,1 @@
-![Schema](https://github.com/Ace-0101/MovieTracker/blob/main/movietrackerdb.png)
+![Schema](https://github.com/Ace-0101/MovieTracker/blob/main/dbmovieapp.png)
