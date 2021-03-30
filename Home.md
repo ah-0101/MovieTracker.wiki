@@ -4,4 +4,4 @@ Welcome to the MovieTracker wiki!
 
 ## [Feature List](./Feature-List)
 ## [Database Schema](./database-schema)
-## [Front End Routes](./front-end-routes)
+## [Front End Routes](./frontend-routes)
