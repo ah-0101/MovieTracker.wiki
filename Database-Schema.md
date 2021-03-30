@@ -59,3 +59,12 @@
 * Favorites `many to one` `Users` (Through user_id) association.
 * Favorites `many to one` `Users`(Through movie_id) association.   
 ***
+
+## Categories
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| name | varchar 40| Not Null |
+
+### Model Associations:
+* Categories `many-to-one` `Movies` association.
