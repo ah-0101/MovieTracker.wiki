@@ -31,3 +31,31 @@
 * Unique index on `[movie_name]`
 * Movies `one-to-many` `category` association.
 * Movies `one-to-many` `Reviews` association.
+
+
+## Reviews
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null = False |
+| rating| integer |
+| movie_id | integer | Foreign Key to Movie |
+| user_id | integer | Foreign Key to User |
+
+
+### Model Associations:
+* Reviews `many to one` `Users` (Through user_id) association.
+* Reviews `many to one` `Movies`(Through movie_id) association.  
+
+
+
+## Favorites
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null = False |
+| movie_id| integer | Foreign Key |
+| user_id | integer | Foreign Key |
+
+### Model Associations:
+* Favorites `many to one` `Users` (Through user_id) association.
+* Favorites `many to one` `Users`(Through movie_id) association.   
+***
